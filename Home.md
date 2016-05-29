@@ -1,0 +1,2 @@
+Welcome to the Student-Database-Management-System-in-c++ -for-student-admin-teachers-and-guest wiki!
+  Student database management system project in c++ is user friendly. Admin plays a role of handling and uploading details of student and teachers. Teachers can manage students' details such as marks, attendance and etc. Students can view their marks,attendance ,time-table, notifications ,write complaints and upload their papers and projects.Any Guest van view the papers and projects.    
